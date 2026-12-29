@@ -99,7 +99,7 @@ export default function Contact() {
                                 </a>
 
                                 {/* Phone Card */}
-                                <a href="tel:+1234567890" className="contact-info-card">
+                                <a href="tel:+918826637875" className="contact-info-card">
                                     <div className="contact-icon-box icon-phone">
                                         <Phone size={22} />
                                     </div>
@@ -127,7 +127,7 @@ export default function Contact() {
                                 <div className="social-icons-row">
                                     {/* GitHub */}
                                     <a
-                                        href="https://github.com"
+                                        href="https://github.com/Sadafhashmi99"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="social-icon-btn"
@@ -153,7 +153,7 @@ export default function Contact() {
 
                                     {/* Instagram */}
                                     <a
-                                        href="https://instagram.com"
+                                        href="https://www.instagram.com/sadafhashmi?gwpx=eWE0ZDVhdzJzd2I2"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="social-icon-btn"
@@ -163,19 +163,6 @@ export default function Contact() {
                                             <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
                                             <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
                                             <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
-                                        </svg>
-                                    </a>
-
-                                    {/* Portfolio / Website */}
-                                    <a
-                                        href="#home"
-                                        className="social-icon-btn"
-                                        aria-label="Website"
-                                    >
-                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                                            <circle cx="12" cy="12" r="10" />
-                                            <line x1="2" y1="12" x2="22" y2="12" />
-                                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
                                         </svg>
                                     </a>
                                 </div>

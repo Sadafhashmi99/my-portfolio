@@ -18,7 +18,7 @@ export default function Home() {
                         <h4 className="hero-subtitle">Hi, I'm Sadaf</h4>
 
                         <h1 className="hero-title">
-                            <span className="hero-title-line hero-title-line-nowrap">I build mobile and web</span>
+                            <span className="hero-title-line hero-title-line-nowrap">I build mobile and web</span>{' '}
                             <span className="hero-title-line hero-title-line-nowrap">apps <span className="gradient-text">people enjoy using.</span></span>
                         </h1>
 

@@ -238,8 +238,7 @@ section {
 }
 
 .hero-title {
-  /* font-size: clamp(1.85rem, 2.7vw, 2.95rem); */
-  font-size: 52px;
+  font-size: clamp(1.85rem, 3.4vw, 3.15rem);
   font-weight: 800;
   line-height: 1.22;
   letter-spacing: -0.5px;
@@ -1927,7 +1926,7 @@ section {
   }
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1200px) {
   .hero-title-line-nowrap {
     white-space: nowrap;
   }

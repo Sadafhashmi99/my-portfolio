@@ -37,7 +37,7 @@ export default function Footer() {
                         <div className="footer-social-icons">
                             {/* GitHub */}
                             <a
-                                href="https://github.com"
+                                href="https://github.com/Sadafhashmi99"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="footer-social-btn"
@@ -63,7 +63,7 @@ export default function Footer() {
 
                             {/* Instagram */}
                             <a
-                                href="https://instagram.com"
+                                href="https://www.instagram.com/sadafhashmi?gwpx=eWE0ZDVhdzJzd2I2"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="footer-social-btn"
@@ -75,20 +75,7 @@ export default function Footer() {
                                     <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
                                 </svg>
                             </a>
-
-                            {/* Website / Portfolio */}
-                            <a
-                                href="#home"
-                                className="footer-social-btn"
-                                aria-label="Website"
-                            >
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                                    <circle cx="12" cy="12" r="10" />
-                                    <line x1="2" y1="12" x2="22" y2="12" />
-                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-                                </svg>
-                            </a>
-                        </div>
+                                </div>
                     </div>
 
                     {/* Col 2: Quick Links */}
@@ -115,14 +102,14 @@ export default function Footer() {
                             <span className="footer-title-bar"></span>
                         </h4>
                         <div className="footer-contact-items">
-                            <a href="mailto:sadaf@example.com" className="footer-contact-row">
+                            <a href="mailto:sadafhashmi735@gmail.com" className="footer-contact-row">
                                 <div className="footer-icon-circle">
                                     <Mail size={16} />
                                 </div>
                                 <span>sadafhashmi735@gmail.com</span>
                             </a>
 
-                            <a href="tel:+1234567890" className="footer-contact-row">
+                            <a href="tel:+918826637875" className="footer-contact-row">
                                 <div className="footer-icon-circle">
                                     <Phone size={16} />
                                 </div>
