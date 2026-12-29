@@ -42,7 +42,7 @@ export default function About() {
         },
         {
             category: 'Integrations & Tools',
-            skills: ['Git', 'Postman', "VS Code", "Google ML Kit", "Google Maps", "Google ML Kit", "Stripe Integration"],
+            skills: ['Git', 'Postman', 'VS Code', 'Google ML Kit', 'Google Maps', 'Stripe Integration'],
         },
     ];
 
